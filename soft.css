@@ -1,0 +1,362 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #454545;
+    background: white;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+header {
+    max-width: 1100px;
+    margin: auto;
+    padding: 15px 35px;
+}
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #63ae94;
+    font-weight: bold;
+    font-size: 15px;
+    border: none;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 12px;
+    color: #888;
+}
+
+.account {
+    padding: 9px 15px;
+    border: 1px solid #dce9e4;
+    color: #63ae94;
+    border-radius: 4px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid #eee;
+    margin-top: 15px;
+    padding-top: 14px;
+}
+nav a {
+    font-size: 11px;
+    color: #888;
+}
+.intro {
+    max-width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.intro-text {
+    margin: 30px auto;
+    margin-left:100px;
+    max-width: 460px;
+}
+h1 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    margin: 0 0 22px;
+}
+.intro-text p {
+    font-size: 12px;
+    color: #777;
+}
+.features {
+    background: #f8f8fc;
+    padding: 35px 20px 55px;
+}
+.cards {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.card {
+    flex: 1 1 40%;
+    min-width: 200px;
+    height: 250px;
+    border-radius: 10px;
+    padding: 22px;
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+}
+.card h2 {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 auto;
+    max-width: 350px;
+    position: relative;
+    z-index: 2;
+}
+.peach{
+    background: #fbe4d9;
+}
+.mint{
+    background: #dff2eb;
+}
+.yellow{
+    background: #fff0c3;
+}
+.lavender{
+    background: #e9e9fb;
+}
+.wide {
+    flex-basis: 100%;
+    height: 275px;
+}
+.payment {
+    background: #fff0c3;
+    padding: 28px 22px 20px;
+    height: 400px;
+}
+
+.payment h2 {
+    max-width: 760px;
+    font-size: 15px;
+    margin: 0 auto;
+}
+
+.payment-content {
+    height: 340px;
+    width: 760px;
+    margin: 12px auto 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+.login-card {
+    width: 205px;
+    padding: 15px 13px;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.login-card h3 {
+    text-align: center;
+    font-size: 16px;
+    margin: 0 0 5px;
+}
+
+.login-card label {
+    font-size: 10px;
+    color: #777;
+}
+
+.login-card input {
+    width: 90%;
+    height: 34px;
+    padding: 7px 9px;
+    border: 1px solid #e7e7e7;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+.login-card button {
+    width: 100%;
+    height: 35px;
+    border: none;
+    border-radius: 5px;
+    background: #59b798;
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.gosuslugi {
+    text-align: center;
+    font-size: 10px;
+    color: #62aa91;
+    padding: 9px 2px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+}
+.salary-card {
+    flex-basis: 100%;
+    height: 260px;
+    position: relative;
+    background: #dff2eb;
+    display: flex;
+    justify-content: space-between;
+}
+
+.salary-card h2 {
+    max-width: 520px;
+    font-size: 13px;
+    text-align: start;
+}
+.question {
+    background: #dff2eb;
+    padding: 40px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.question h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin: 0 0 10px;
+}
+
+.question p {
+    font-size: 12px;
+    color: #718079;
+}
+footer {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 35px 20px;
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.footer-grid p,
+.footer-grid a {
+    font-size: 10px;
+    color: #777;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    max-width: 180px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #eee;
+    margin-top: 25px;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 9px;
+    color: #aaa;
+}
+.h img{
+    margin-left: 30px;
+    width: 500px;
+    height: 300px;
+}
+.h{
+    height: 140%;
+    width: 100%;
+}
+.p{
+    height: 100%;
+    width: 100%;
+}
+.p img{
+    height: 200px;
+    width: 300px;
+    margin-top: 10px;
+}
+.c{
+    height: 100%;
+    width: 100%;
+}
+.c img{
+    height: 200px;
+    width: 300px;
+    margin-top: 10px;
+}
+.right-hand{
+    height: 100%;
+    width: 30%;
+}
+.right-hand img{
+    height: 120%;
+    width: 120%;
+    margin-top: 10px;
+    margin-left: 50px;
+}
+.clock{
+    height: 100%;
+    width: 100%;
+}
+.clock img{
+    height: 200px;
+    width: 300px;
+    margin-top: 10px;
+}
+.left-hand{
+    width: 30%;
+    height: 100%;
+}
+.k{
+    height: 100%;
+    width: 100%;
+}
+.k img{
+    height: 200px;
+    width: 300px;
+    margin-top: 10px;
+}
+.earth{
+    height: 100%;
+    width: 100%;
+}
+.earth img{
+    height: 200px;
+    width: 300px;
+    margin-top: 10px;
+}
+.ok{
+    height: 100%;
+    width: 100%;
+}
+.ok img{
+    height: 250px;
+    width: 200px;
+    margin-top: 10px;
+    transform: scaleX(-1);
+}
+.call img{
+    height: 100px;
+    margin-right: 400px;
+}
+.col{
+    width: 50%;
+}
+.com img{
+    height: 250px;
+    margin-top: 60px;
+    margin-right: 260px;
+    transform: scaleX(-1);
+}
+.kal{
+    width: 50%;
+    height: 100%;
+}
+.kal img{
+    width: 70%;
+}
+.left-hand img{
+    transform: scaleX(-1);
+    height: 120%;
+    width: 120%;
+    margin-top: 10px;
+    margin-right: 100px;
+}
